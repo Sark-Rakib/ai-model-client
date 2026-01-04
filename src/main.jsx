@@ -87,11 +87,7 @@ const router = createBrowserRouter([
 
         loader: ({ params }) =>
           fetch(`https://ai-model-server-phi.vercel.app/purchase/${params.id}`),
-        element: (
-          <PrivateRoute>
-            <ViewDetails></ViewDetails>
-          </PrivateRoute>
-        ),
+        element: <ViewDetails></ViewDetails>,
 
         hydrateFallbackElement: <Loading></Loading>,
       },
@@ -101,11 +97,7 @@ const router = createBrowserRouter([
         loader: ({ params }) =>
           fetch(`https://ai-model-server-phi.vercel.app/models/${params.id}`),
 
-        element: (
-          <PrivateRoute>
-            <DetailsCard></DetailsCard>
-          </PrivateRoute>
-        ),
+        element: <DetailsCard></DetailsCard>,
         hydrateFallbackElement: <Loading></Loading>,
       },
 
