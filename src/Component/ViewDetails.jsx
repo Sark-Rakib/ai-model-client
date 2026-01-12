@@ -10,6 +10,7 @@ const ViewDetails = () => {
 
   return (
     <div className="w-11/12 mx-auto mt-10">
+      <title>AI Model | Details</title>
       <h1 className="text-3xl font-bold mb-2">{data.name}</h1>
       <div className="md:flex-row gap-8 items-center">
         <img

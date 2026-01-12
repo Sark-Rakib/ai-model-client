@@ -46,14 +46,15 @@ const AddModel = () => {
   };
 
   return (
-    <div className="w-11/15 mx-auto mt-10 p-6 bg-purple-300 rounded-lg shadow-md">
+    <div className="w-11/15 mx-auto mt-10 p-6 bg-gray-100 text-black rounded-lg shadow-md">
+      <title>AI Model | Add Model</title>
       <h2 className="text-2xl font-bold mb-6 text-center">Add New AI Model</h2>
       <form onSubmit={handleAddModel} className="flex flex-col gap-4">
         <input
           type="text"
           name="name"
           placeholder="Model Name"
-          className="border p-2 rounded"
+          className="border p-2 text-black rounded"
           required
         />
         <input

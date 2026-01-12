@@ -8,6 +8,7 @@ const UserProfile = () => {
 
   return (
     <div className="w-11/12 mx-auto mt-10 bg-purple-300 rounded p-5">
+      <title>AI Model | My Profile</title>
       <div className="flex justify-center items-center gap-10">
         <div>
           <img className="rounded-full" src={user?.photoURL} alt="" />

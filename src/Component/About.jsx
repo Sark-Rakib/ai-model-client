@@ -3,6 +3,7 @@ import React from "react";
 const About = () => {
   return (
     <div className="bg-gray-100 w-11/12 mx-auto mt-10 p-5 rounded dark:bg-gray-900 text-gray-800 dark:text-gray-200 min-h-screen">
+      <title>AI Model | About Us</title>
       {/* Hero / Intro */}
       <section className="py-16 text-center px-4 bg-purple-500 text-white">
         <h1 className="text-4xl md:text-5xl font-bold mb-4">About AI Models</h1>

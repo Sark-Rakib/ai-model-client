@@ -4,6 +4,7 @@ const Contact = () => {
   return (
     <div className="min-h-screen w-11/12 mx-auto rounded mt-10 bg-gray-100 dark:bg-gray-900 px-4 py-10">
       <div className="max-w-6xl mx-auto">
+        <title>AI Model | Contact Us</title>
         {/* Header */}
         <div className="text-center mb-10">
           <h1 className="text-3xl md:text-4xl font-bold text-gray-800 dark:text-white">

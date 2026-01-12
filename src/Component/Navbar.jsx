@@ -41,7 +41,7 @@ const Navbar = () => {
         </div>
 
         {/* Desktop NavLinks */}
-        <div className="hidden md:flex items-center gap-6 font-semibold ml-20">
+        <div className="hidden md:flex items-center gap-6 ml-20">
           <NavLink to="/" className="text-white hover:text-gray-200">
             Home
           </NavLink>
@@ -118,7 +118,7 @@ const Navbar = () => {
       </div>
 
       {open && (
-        <div className="flex flex-col md:hidden gap-4 mt-4 font-semibold bg-purple-400 p-4 rounded-2xl transition-all duration-300 ease-in-out">
+        <div className="flex flex-col md:hidden gap-4 mt-4 bg-purple-400 p-4 rounded-2xl transition-all duration-300 ease-in-out">
           <NavLink
             to="/"
             className="text-white hover:text-gray-200"

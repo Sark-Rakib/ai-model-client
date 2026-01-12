@@ -110,6 +110,7 @@ const DetailsCard = () => {
 
   return (
     <div className="w-11/12 mx-auto mt-10">
+      <title>AI Model | Details</title>
       <div>
         <h2 className="text-2xl font-semibold mb-3">{data.name}</h2>
         <img

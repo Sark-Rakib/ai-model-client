@@ -21,6 +21,7 @@ const DashboardLayout = () => {
   };
   return (
     <div>
+      <title>AI Model | Dashboard</title>
       <div className="drawer lg:drawer-open">
         <input id="my-drawer-4" type="checkbox" className="drawer-toggle" />
         <div className="drawer-content">

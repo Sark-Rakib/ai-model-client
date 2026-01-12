@@ -23,6 +23,7 @@ const MyModel = () => {
   }
   return (
     <div className="w-11/12 mx-auto mt-10">
+      <title>AI Model | My Models</title>
       <h1 className="text-center mb-5 text-2xl font-semibold">
         My <span className="text-purple-400">Models</span>
       </h1>

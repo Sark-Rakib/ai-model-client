@@ -6,6 +6,7 @@ const MyModelDetails = () => {
 
   return (
     <div className="w-10/12 mx-auto mt-10">
+      <title>AI Model | My Model Details</title>
       <div className="p-6 bg-white rounded-xl shadow-md">
         <img
           src={model.image}

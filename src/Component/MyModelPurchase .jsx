@@ -21,6 +21,7 @@ const MyModelPurchase = () => {
 
   return (
     <div className="w-11/12 mx-auto my-10">
+      <title>AI Model | My Purchases</title>
       <h1 className="text-3xl font-bold mb-6 text-center">
         My Model Purchases:{" "}
         <span className="text-purple-500">{purchases.length}</span>

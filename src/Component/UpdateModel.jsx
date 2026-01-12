@@ -56,6 +56,7 @@ const UpdateModel = () => {
   };
   return (
     <div className="relative text-center mx-auto mt-10 w-11/12">
+      <title>AI Model | Update Model</title>
       <div
         className="absolute inset-0 bg-cover bg-center opacity-20"
         style={{

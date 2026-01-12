@@ -23,6 +23,7 @@ import ViewDetails from "./Component/ViewDetails.jsx";
 import Contact from "./Component/Contact.jsx";
 import About from "./Component/About.jsx";
 import DashboardLayout from "./Layout/DashboardLayout.jsx";
+import DashboardHome from "./Component/DashboardHome.jsx";
 
 const router = createBrowserRouter([
   {
@@ -113,6 +114,12 @@ const router = createBrowserRouter([
   {
     path: "/dashboard",
     Component: DashboardLayout,
+    children: [
+      {
+        index: true,
+        Component: DashboardHome,
+      },
+    ],
   },
   {
     path: "*",
